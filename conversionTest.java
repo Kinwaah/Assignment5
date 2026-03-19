@@ -91,6 +91,7 @@ public class conversionTest {
     //mph to kph
     //red: wrote test before convertMph2Kph(), test failed at compile
     //green: added convertMph2Kph() to conversion.java using kph = mph * 1.60934, test passed
+    //refactor: added method so passes
     @Test
     public void testMphToKph() {
         conv.roundDecimal = 4;
@@ -101,6 +102,7 @@ public class conversionTest {
     //kph to mph
     //red: wrote test before convertKph2Mph(), failed
     //green: added convertKph2Mph() using formula mph = kph * 0.621371, test passed
+    //refactor: added method so passes
     @Test
     public void testKphToMph() {
         conv.roundDecimal = 4;
@@ -111,6 +113,7 @@ public class conversionTest {
     //Kelvin to Celsius
     //red: wrote test before convertK2C(), failed
     //green: added convertK2C() using formula C = K - 273.15, test passed
+    //refactor: added method so passes
     @Test
     public void testKelvinToCelsius() {
         conv.roundDecimal = 4;
@@ -121,7 +124,7 @@ public class conversionTest {
     //Celsius to Kelvin
     //red: wrote test before convertC2K(), test failed
     //green: added convertC2K() using formula K = C + 273.15, test passed
-    //refactor: used "CK" as the switch key in main() since "C" was already taken by 
+    //refactor: added method so passes, used "CK" as the switch key in main() since "C" was already taken by 
     // the existing Celsius to Fahrenheit conversion.
     @Test
     public void testCelsiusToKelvin() {
